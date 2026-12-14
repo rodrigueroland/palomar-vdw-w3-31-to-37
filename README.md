@@ -14,6 +14,10 @@ Kernel-checked Lean 4 certificates (`decide +kernel`, zero `sorry`, zero `native
 | **36** | `> 1260` (`≥ 1261`, TaSSAT TACAS 2024) | **`W(3, 36) > 1267` (`≥ 1268`)** | **`+7`** | `100` / `1167` |
 | **37** | `> 1340` (`≥ 1341`, TaSSAT TACAS 2024) | **`W(3, 37) > 1341` (`≥ 1342`)** | **`+1`** | `103` / `1238` |
 
+## Benchmark Audit Scope (December 2026) & Companion Archive
+- **Benchmark audit (checked 2026-12-13):** Prior best published bounds for `31 ≤ t ≤ 37` were audited across OEIS `A171081`, the Palomar Registry API (`PALOMAR-2026-12-06-000048` for `t = 33`), Zenodo record `21943191` (Marcano, Aug 2026, for `t = 31`), and the public TACAS 2024 TaSSAT solve logs (`solimul/TACAS-24-solve_details` for `t = 32, 34, 35, 36, 37`). All gains are stated directly relative to these audited bounds.
+- **First presentation & companion archive:** These seven bounds and their Lean 4 kernel certificates are first presented simultaneously in this Palomar submission and its companion preprint/dataset archive [`10.5281/zenodo.25171800`](https://doi.org/10.5281/zenodo.25171800) (`rodrigueroland/vdw-exact-values-and-lower-bounds`).
+
 ## Files
 - `StandaloneKernelCerts.lean`: Zero-dependency pure Lean 4 Init kernel proof (`lean StandaloneKernelCerts.lean` exits `0` in ~8 s).
 - `Challenge.lean`, `VdWProofs.lean`, `Solution.lean`, `lakefile.toml`, `lean-toolchain`, `comparator.json`: Full Mathlib `Green14` formalization matching `PALOMAR-2026-12-06-000048`.
